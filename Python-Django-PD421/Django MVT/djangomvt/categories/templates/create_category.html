@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}Створити категорію{% endblock %}
+
+{% block content %}
+
+<div class="card shadow-lg p-4 rounded-4">
+    <h2 class="mb-4 text-center">➕ Створення категорії</h2>
+
+    <form>
+        <div class="mb-3">
+            <label class="form-label">Назва категорії</label>
+            <input type="text" class="form-control" placeholder="Наприклад: Ноутбуки">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Слаг (URL)</label>
+            <input type="text" class="form-control" placeholder="napriklad-noutbuky">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Опис</label>
+            <textarea class="form-control" rows="4" placeholder="Опис категорії"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Зображення</label>
+            <input type="file" class="form-control">
+        </div>
+
+        <button class="btn btn-success w-100">
+            💾 Створити (поки без функціоналу)
+        </button>
+    </form>
+</div>
+
+{% endblock %}
